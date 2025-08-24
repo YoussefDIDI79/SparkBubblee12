@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SparkBubble - Agence de Développement Web</title>
+    <meta name="description" content="SparkBubble - Agence spécialisée dans le développement web moderne et l'innovation numérique">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/animations.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/responsive.css') }}">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text sparkle">SparkBubble</span>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#home" class="nav-link" data-fr="Accueil" data-en="Home">Accueil</a>
+                <a href="#services" class="nav-link" data-fr="Services" data-en="Services">Services</a>
+                <a href="#skills" class="nav-link" data-fr="Compétences" data-en="Skills">Compétences</a>
+                <a href="#projects" class="nav-link" data-fr="Projets" data-en="Projects">Projets</a>
+                <a href="#testimonials" class="nav-link" data-fr="Témoignages" data-en="Testimonials">Témoignages</a>
+                <a href="#contact" class="nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+            </div>
+            
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title fade-in-up" 
+                data-fr="Nous nous spécialisons dans la création d'expériences web exceptionnelles qui génèrent des résultats et inspirent l'innovation"
+                data-en="We specialize in crafting exceptional web experiences that drive results and inspire innovation">
+                Nous nous spécialisons dans la création d'expériences web exceptionnelles qui génèrent des résultats et inspirent l'innovation
+            </h1>
+            <p class="hero-subtitle fade-in-up delay-2" 
+               data-fr="Transformons vos idées numériques en réalité extraordinaire avec notre expertise en développement web moderne"
+               data-en="Transform your digital ideas into extraordinary reality with our modern web development expertise">
+                Transformons vos idées numériques en réalité extraordinaire avec notre expertise en développement web moderne
+            </p>
+            <button class="cta-button fade-in-up delay-4" 
+                    data-fr="Découvrir nos services"
+                    data-en="Discover our services">
+                Découvrir nos services
+            </button>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" 
+                data-fr="Nos Services Numériques"
+                data-en="Our Digital Services">
+                Nos Services Numériques
+            </h2>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 data-fr="Développement Web Sur Mesure"
+                        data-en="Custom Web Development">
+                        Développement Web Sur Mesure
+                    </h3>
+                    <p data-fr="Solutions web personnalisées construites à partir de zéro en utilisant des technologies de pointe. Développement full-stack avec des frameworks modernes et des performances optimisées."
+                       data-en="Tailored web solutions built from scratch using cutting-edge technologies. Full-stack development with modern frameworks and optimized performance.">
+                        Solutions web personnalisées construites à partir de zéro en utilisant des technologies de pointe. Développement full-stack avec des frameworks modernes et des performances optimisées.
+                    </p>
+                    <div class="service-tech">
+                        <span>React</span>
+                        <span>Next.js</span>
+                        <span>TypeScript</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 data-fr="Design UI/UX"
+                        data-en="UI/UX Design">
+                        Design UI/UX
+                    </h3>
+                    <p data-fr="Design centré sur l'utilisateur qui combine esthétique et fonctionnalité. Création d'interfaces intuitives qui engagent les utilisateurs et stimulent les conversions."
+                       data-en="User-centered design that combines aesthetics with functionality. Creating intuitive interfaces that engage users and drive conversions.">
+                        Design centré sur l'utilisateur qui combine esthétique et fonctionnalité. Création d'interfaces intuitives qui engagent les utilisateurs et stimulent les conversions.
+                    </p>
+                    <div class="service-tech">
+                        <span>Figma</span>
+                        <span>Adobe XD</span>
+                        <span>Sketch</span>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 data-fr="Solutions E-commerce"
+                        data-en="E-commerce Solutions">
+                        Solutions E-commerce
+                    </h3>
+                    <p data-fr="Développement complet de boutique en ligne avec intégration de paiement sécurisé. Plateformes e-commerce évolutives qui grandissent avec votre entreprise."
+                       data-en="Complete online store development with secure payment integration. Scalable e-commerce platforms that grow with your business.">
+                        Développement complet de boutique en ligne avec intégration de paiement sécurisé. Plateformes e-commerce évolutives qui grandissent avec votre entreprise.
+                    </p>
+                    <div class="service-tech">
+                        <span>Shopify</span>
+                        <span>WooCommerce</span>
+                        <span>Stripe</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title" 
+                data-fr="Nos Compétences"
+                data-en="Our Skills">
+                Nos Compétences
+            </h2>
+            <p class="section-subtitle" 
+               data-fr="Expertise dans les technologies web modernes et les outils, illustrée avec des niveaux de compétence."
+               data-en="Expertise in modern web technologies and tools, illustrated with proficiency levels.">
+                Expertise dans les technologies web modernes et les outils, illustrée avec des niveaux de compétence.
+            </p>
+            
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">⚛️ React</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">🟢 Node.js</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">🚂 Express.js</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">📘 TypeScript</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">💨 Tailwind</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">🎨 UI/UX Design</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">🗄️ NoSQL</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80"></div>
+                    </div>
+                </div>
+                
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <span class="skill-name">🐳 Docker</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="75"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title" 
+                data-fr="Nos Projets"
+                data-en="Our Projects">
+                Nos Projets
+            </h2>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-fr="SourireCare Dental - Site de Clinique"
+                            data-en="SourireCare Dental - Clinic Website">
+                            SourireCare Dental - Site de Clinique
+                        </h3>
+                        <p data-fr="Site web professionnel pour une clinique dentaire spécialisée dans les soins bucco-dentaires et l'esthétique du sourire avec prise de rendez-vous en ligne."
+                           data-en="Professional website for a dental clinic specialized in oral care and smile aesthetics with online appointment booking.">
+                            Site web professionnel pour une clinique dentaire spécialisée dans les soins bucco-dentaires et l'esthétique du sourire avec prise de rendez-vous en ligne.
+                        </p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Node.js</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <button class="project-btn" 
+                                data-fr="Voir le Projet"
+                                data-en="View Project">
+                            Voir le Projet
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-fr="BoxMedia - Agence Numérique"
+                            data-en="BoxMedia - Digital Agency">
+                            BoxMedia - Agence Numérique
+                        </h3>
+                        <p data-fr="Nous transformons vos idées numériques en réalité extraordinaire. Chez BoxMedia, nous combinons créativité et technologie pour vous offrir des solutions numériques d'exception."
+                           data-en="We transform your digital ideas into extraordinary reality. At BoxMedia, we combine creativity and technology to offer you exceptional digital solutions.">
+                            Nous transformons vos idées numériques en réalité extraordinaire. Chez BoxMedia, nous combinons créativité et technologie pour vous offrir des solutions numériques d'exception.
+                        </p>
+                        <div class="project-tech">
+                            <span>Vue.js</span>
+                            <span>Express</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <button class="project-btn" 
+                                data-fr="Voir le Projet"
+                                data-en="View Project">
+                            Voir le Projet
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-shopping-bag"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-fr="E-Commerce Revolution"
+                            data-en="E-Commerce Revolution">
+                            E-Commerce Revolution
+                        </h3>
+                        <p data-fr="Une plateforme qui redéfinit l'expérience d'achat en ligne avec des fonctionnalités avancées et une interface utilisateur révolutionnaire."
+                           data-en="A platform that redefines the online shopping experience with advanced features and a revolutionary user interface.">
+                            Une plateforme qui redéfinit l'expérience d'achat en ligne avec des fonctionnalités avancées et une interface utilisateur révolutionnaire.
+                        </p>
+                        <div class="project-tech">
+                            <span>Next.js</span>
+                            <span>Stripe</span>
+                            <span>Redis</span>
+                        </div>
+                        <button class="project-btn" 
+                                data-fr="Voir le Projet"
+                                data-en="View Project">
+                            Voir le Projet
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-university"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-fr="Digital Banking Experience"
+                            data-en="Digital Banking Experience">
+                            Digital Banking Experience
+                        </h3>
+                        <p data-fr="L'avenir de la banque digitale prend forme avec une plateforme sécurisée et intuitive pour tous vos besoins financiers."
+                           data-en="The future of digital banking takes shape with a secure and intuitive platform for all your financial needs.">
+                            L'avenir de la banque digitale prend forme avec une plateforme sécurisée et intuitive pour tous vos besoins financiers.
+                        </p>
+                        <div class="project-tech">
+                            <span>Angular</span>
+                            <span>Spring Boot</span>
+                            <span>MySQL</span>
+                        </div>
+                        <button class="project-btn" 
+                                data-fr="Voir le Projet"
+                                data-en="View Project">
+                            Voir le Projet
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-fr="Smart Analytics Dashboard"
+                            data-en="Smart Analytics Dashboard">
+                            Smart Analytics Dashboard
+                        </h3>
+                        <p data-fr="Transformez vos données en insights puissants avec notre tableau de bord analytique intelligent et personnalisable."
+                           data-en="Transform your data into powerful insights with our intelligent and customizable analytics dashboard.">
+                            Transformez vos données en insights puissants avec notre tableau de bord analytique intelligent et personnalisable.
+                        </p>
+                        <div class="project-tech">
+                            <span>D3.js</span>
+                            <span>Python</span>
+                            <span>ElasticSearch</span>
+                        </div>
+                        <button class="project-btn" 
+                                data-fr="Voir le Projet"
+                                data-en="View Project">
+                            Voir le Projet
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-fr="Mobile App Innovation"
+                            data-en="Mobile App Innovation">
+                            Mobile App Innovation
+                        </h3>
+                        <p data-fr="Une application qui révolutionne la façon dont nous interagissons avec la technologie mobile au quotidien."
+                           data-en="An application that revolutionizes the way we interact with mobile technology in our daily lives.">
+                            Une application qui révolutionne la façon dont nous interagissons avec la technologie mobile au quotidien.
+                        </p>
+                        <div class="project-tech">
+                            <span>React Native</span>
+                            <span>Firebase</span>
+                            <span>GraphQL</span>
+                        </div>
+                        <button class="project-btn" 
+                                data-fr="Voir le Projet"
+                                data-en="View Project">
+                            Voir le Projet
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title" 
+                data-fr="Écoutez les témoignages de nos clients satisfaits !"
+                data-en="Hear stories straight from the people we helped!">
+                Écoutez les témoignages de nos clients satisfaits !
+            </h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p data-fr="SparkBubble a transformé notre vision en un site web exceptionnel. L'équipe a compris nos besoins et a livré bien au-delà de nos attentes. Le processus était fluide et professionnel."
+                       data-en="SparkBubble transformed our vision into an exceptional website. The team understood our needs and delivered well beyond our expectations. The process was smooth and professional.">
+                        SparkBubble a transformé notre vision en un site web exceptionnel. L'équipe a compris nos besoins et a livré bien au-delà de nos attentes. Le processus était fluide et professionnel.
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>MJ</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Marie Dubois</h4>
+                            <span data-fr="Directrice Marketing"
+                                  data-en="Marketing Director">
+                                Directrice Marketing
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p data-fr="Travailler avec SparkBubble a fait toute la différence. Leur expertise technique combinée à leur créativité nous a permis de nous démarquer de la concurrence. Résultats impressionnants !"
+                       data-en="Working with SparkBubble made all the difference. Their technical expertise combined with their creativity allowed us to stand out from the competition. Impressive results!">
+                        Travailler avec SparkBubble a fait toute la différence. Leur expertise technique combinée à leur créativité nous a permis de nous démarquer de la concurrence. Résultats impressionnants !
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>PC</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Pierre Chen</h4>
+                            <span data-fr="CEO StartupTech"
+                                  data-en="CEO StartupTech">
+                                CEO StartupTech
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p data-fr="J'avais des attentes élevées, et ils les ont complètement dépassées. De la stratégie à l'exécution, chaque détail était parfait. Je les recommande vivement !"
+                       data-en="I had high expectations, and they completely exceeded them. From strategy to execution, every detail was perfect. I highly recommend them!">
+                        J'avais des attentes élevées, et ils les ont complètement dépassées. De la stratégie à l'exécution, chaque détail était parfait. Je les recommande vivement !
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>SL</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sophie Laurent</h4>
+                            <span data-fr="Fondatrice EcoShop"
+                                  data-en="Founder EcoShop">
+                                Fondatrice EcoShop
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title" 
+                data-fr="Contactez-nous"
+                data-en="Contact Us">
+                Contactez-nous
+            </h2>
+            <p class="section-subtitle" 
+               data-fr="Prêt à donner vie à votre projet ? Contactez-nous dès aujourd'hui !"
+               data-en="Ready to bring your project to life? Contact us today!">
+                Prêt à donner vie à votre projet ? Contactez-nous dès aujourd'hui !
+            </p>
+            
+            <div class="contact-content">
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required 
+                                   data-placeholder-fr="Votre nom"
+                                   data-placeholder-en="Your name"
+                                   placeholder="Votre nom">
+                            <label for="name" 
+                                   data-fr="Nom"
+                                   data-en="Name">
+                                Nom
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required 
+                                   data-placeholder-fr="votre@email.com"
+                                   data-placeholder-en="your@email.com"
+                                   placeholder="votre@email.com">
+                            <label for="email" 
+                                   data-fr="Email"
+                                   data-en="Email">
+                                Email
+                            </label>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" required 
+                                      data-placeholder-fr="Parlez-nous de votre projet..."
+                                      data-placeholder-en="Tell us about your project..."
+                                      placeholder="Parlez-nous de votre projet..."></textarea>
+                            <label for="message" 
+                                   data-fr="Message"
+                                   data-en="Message">
+                                Message
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" 
+                                data-fr="Envoyer le message"
+                                data-en="Send message">
+                            Envoyer le message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-fr="Email"
+                                data-en="Email">
+                                Email
+                            </h4>
+                            <p>contact@sparkbubble.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-fr="Téléphone"
+                                data-en="Phone">
+                                Téléphone
+                            </h4>
+                            <p>+33 1 23 45 67 89</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-fr="Adresse"
+                                data-en="Address">
+                                Adresse
+                            </h4>
+                            <p data-fr="123 Rue de l'Innovation, 75001 Paris, France"
+                               data-en="123 Innovation Street, 75001 Paris, France">
+                                123 Rue de l'Innovation, 75001 Paris, France
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-text sparkle">SparkBubble</span>
+                    <p data-fr="Agence de développement web moderne"
+                       data-en="Modern web development agency">
+                        Agence de développement web moderne
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-fr="Liens rapides"
+                        data-en="Quick Links">
+                        Liens rapides
+                    </h4>
+                    <a href="#home" data-fr="Accueil" data-en="Home">Accueil</a>
+                    <a href="#services" data-fr="Services" data-en="Services">Services</a>
+                    <a href="#projects" data-fr="Projets" data-en="Projects">Projets</a>
+                    <a href="#contact" data-fr="Contact" data-en="Contact">Contact</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4 data-fr="Suivez-nous"
+                        data-en="Follow Us">
+                        Suivez-nous
+                    </h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 SparkBubble. <span data-fr="Tous droits réservés."
+                                                  data-en="All rights reserved.">
+                    Tous droits réservés.
+                </span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="{{ url_for('static', filename='js/particles.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/animations.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/language.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
