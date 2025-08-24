@@ -196,6 +196,7 @@ body {
     justify-content: center;
     text-align: center;
     overflow: hidden;
+    z-index: 10;
 }
 
 #particles-canvas {
@@ -209,7 +210,7 @@ body {
 
 .hero-content {
     position: relative;
-    z-index: 2;
+    z-index: 20;
     max-width: 900px;
     padding: 0 var(--spacing-lg);
 }
@@ -255,6 +256,8 @@ body {
 /* Sections */
 section {
     padding: var(--spacing-3xl) 0;
+    position: relative;
+    z-index: 1;
 }
 
 .section-title {
@@ -278,6 +281,8 @@ section {
 /* Services Section */
 .services {
     background: var(--color-gray-light);
+    position: relative;
+    z-index: 5;
 }
 
 .services-grid {
