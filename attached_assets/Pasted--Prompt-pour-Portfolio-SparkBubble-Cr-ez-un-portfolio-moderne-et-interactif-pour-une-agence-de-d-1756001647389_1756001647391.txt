@@ -1,0 +1,182 @@
+# Prompt pour Portfolio SparkBubble
+
+Créez un portfolio moderne et interactif pour une agence de développement web appelée "SparkBubble" en utilisant HTML, CSS et JavaScript vanilla uniquement.
+
+## Structure du Site Web
+
+### Navigation
+- Logo SparkBubble avec effet de scintillement
+- Menu de navigation : Home, Skills, Projects, Contact
+- Design responsive avec hamburger menu sur mobile
+- Animations fluides lors des transitions entre sections
+
+### Section Hero (Accueil)
+**Titre principal :** "We specialize in crafting exceptional web experiences that drive results and inspire innovation"
+
+**Sous-titre :** Texte captivant qui présente votre expertise en développement web moderne
+
+**Éléments visuels :**
+- Animations de particules flottantes en arrière-plan
+- Gradient moderne avec effets de glassmorphism
+- Call-to-action button avec micro-animations
+- Illustration ou animation 3D subtile
+
+### Services Section
+**Titre :** "Our Digital Services"
+
+**3 Services principaux avec cartes interactives :**
+
+1. **Custom Web Development**
+   - Description : "Tailored web solutions built from scratch using cutting-edge technologies. Full-stack development with modern frameworks and optimized performance."
+   - Technologies : React, Next.js, TypeScript
+   - Icône : Code/Developer icon avec animation
+
+2. **UI/UX Design**
+   - Description : "User-centered design that combines aesthetics with functionality. Creating intuitive interfaces that engage users and drive conversions."
+   - Outils : Figma, Adobe XD, Sketch
+   - Icône : Design/Palette icon avec animation
+
+3. **E-commerce Solutions**
+   - Description : "Complete online store development with secure payment integration. Scalable e-commerce platforms that grow with your business."
+   - Plateformes : Shopify, WooCommerce, Stripe
+   - Icône : Shopping/Store icon avec animation
+
+### Skills Section
+**Titre :** "Our Skills"
+**Sous-titre :** "Expertise in modern web technologies and tools, illustrated with proficiency levels."
+
+**Barres de progression animées pour :**
+- ⚛️ React (95%)
+- 🟢 Node.js (90%)
+- 🚂 Express.js (85%)
+- 📘 TypeScript (85%)
+- 💨 Tailwind (80%)
+- 🎨 UI/UX Design (80%)
+- 🗄️ NoSQL (80%)
+- 🐳 Docker (75%)
+
+### Projects Section
+**Titre :** "Our Projects"
+
+**6 projets au total :**
+
+**Projet 1 - SourireCare Dental**
+- Titre : "SourireCare Dental - Clinic Website"
+- Description : "Professional website for a dental clinic specialized in oral care and smile aesthetics with online appointment booking."
+- Image : Mockup du site de clinique dentaire
+- Technologies utilisées
+- Bouton "View Project"
+
+**Projet 2 - BoxMedia Portfolio**
+- Titre : "BoxMedia - Agence Numérique"
+- Tagline : "Agence numérique leader dans la région"
+- Description : "Nous transformons vos idées numériques en réalité extraordinaire. Chez BoxMedia, nous combinons créativité et technologie pour vous offrir des solutions numériques d'exception qui aident votre marque à croître et prospérer à l'ère numérique."
+- Design moderne avec effets visuels
+
+**4 Projets supplémentaires avec descriptions attrayantes :**
+
+**Projet 3** - "E-Commerce Revolution"
+Description mystérieuse : "Une plateforme qui redéfinit l'expérience d'achat en ligne..."
+
+**Projet 4** - "Digital Banking Experience"  
+Description intrigante : "L'avenir de la banque digitale prend forme..."
+
+**Projet 5** - "Smart Analytics Dashboard"
+Description captivante : "Transformez vos données en insights puissants..."
+
+**Projet 6** - "Mobile App Innovation"
+Description accrocheuse : "Une application qui révolutionne la façon dont nous..."
+
+### Testimonials Section
+**Titre :** "Hear stories straight from the people we helped!"
+
+**Design inspiré de l'exemple fourni :**
+- Titre centré avec avatars clients intégrés dans le texte
+- Layout en 3 colonnes avec témoignages clients
+- Icônes de guillemets bleues pour marquer chaque témoignage
+- Arrière-plan avec motifs géométriques subtils
+- Cartes flottantes avec ombres douces
+
+**Témoignages clients (3 témoignages) :**
+
+**Témoignage 1 :**
+"SparkBubble a transformé notre vision en un site web exceptionnel. L'équipe a compris nos besoins et a livré bien au-delà de nos attentes. Le processus était fluide et professionnel."
+
+**Témoignage 2 :**
+"Travailler avec SparkBubble a fait toute la différence. Leur expertise technique combinée à leur créativité nous a permis de nous démarquer de la concurrence. Résultats impressionnants !"
+
+**Témoignage 3 :**
+"J'avais des attentes élevées, et ils les ont complètement dépassées. De la stratégie à l'exécution, chaque détail était parfait. Je les recommande vivement !"
+
+**Éléments visuels :**
+- Avatars clients diversifiés et professionnels
+- Animation d'apparition en cascade
+- Hover effects subtils sur chaque carte
+- Typography moderne et lisible
+- Espacement généreux entre les éléments
+
+### Contact Section
+- Formulaire de contact animé
+- Informations de contact
+- Links vers réseaux sociaux
+- Map interactive (optionnel)
+
+## Directives de Design
+
+### Palette de Couleurs
+- Couleurs modernes avec gradients
+- Dark mode option
+- Accents colorés pour les CTAs
+- Effets de glassmorphism
+
+### Animations JavaScript Vanilla
+- Animations d'entrée pour chaque section avec Intersection Observer API
+- Hover effects sur les cartes avec CSS transitions
+- Smooth scrolling natif
+- Parallax scrolling avec scroll events
+- Loading animations avec CSS keyframes
+- Micro-interactions sur les boutons
+- Menu hamburger animé pour mobile
+- Barres de progression animées avec JavaScript
+
+### Responsive Design avec CSS pur
+- CSS Grid et Flexbox pour les layouts
+- Media queries pour tous les breakpoints
+- Navigation adaptative avec CSS et JavaScript
+- Images responsives avec srcset
+
+### Effets Spéciaux CSS/JS
+- CSS custom properties pour les thèmes
+- Gradient backgrounds animés avec CSS
+- Particle effects avec Canvas API
+- Morphing shapes avec CSS animations
+- Glassmorphism effects avec backdrop-filter
+- Smooth scroll behavior avec JavaScript
+
+## Fonctionnalités Techniques HTML/CSS/JS
+- Performance optimisée avec lazy loading natif
+- SEO friendly avec meta tags appropriés
+- Accessibilité (a11y) avec ARIA labels
+- CSS Grid et Flexbox pour layouts modernes
+- CSS Custom Properties pour la personnalisation
+- Vanilla JavaScript pour toutes les interactions
+- Local Storage pour préférences utilisateur
+- Form validation avec JavaScript natif
+
+### Structure de fichiers recommandée
+```
+index.html
+css/
+  ├── main.css
+  ├── animations.css
+  └── responsive.css
+js/
+  ├── main.js
+  ├── animations.js
+  └── utils.js
+assets/
+  ├── images/
+  └── icons/
+```
+
+Créez une expérience utilisateur exceptionnelle qui reflète l'expertise technique de SparkBubble tout en maintenant un design moderne, élégant et professionnel, le tout avec des technologies web natives.
