@@ -90,6 +90,17 @@
     }
 }
 
+@keyframes ctaButtonEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.9);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
 /* Animation Classes */
 .fade-in-up {
     opacity: 0;
